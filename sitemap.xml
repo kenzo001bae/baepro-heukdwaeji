@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kenzo001bae.github.io/baepro-heukdwaeji/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kenzo001bae.github.io/baepro-heukdwaeji/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kenzo001bae.github.io/baepro-heukdwaeji/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kenzo001bae.github.io/baepro-heukdwaeji/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+  </url>
+  <url>
+    <loc>https://kenzo001bae.github.io/baepro-heukdwaeji/en.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kenzo001bae.github.io/baepro-heukdwaeji/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kenzo001bae.github.io/baepro-heukdwaeji/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kenzo001bae.github.io/baepro-heukdwaeji/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+  </url>
+  <url>
+    <loc>https://kenzo001bae.github.io/baepro-heukdwaeji/zh.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kenzo001bae.github.io/baepro-heukdwaeji/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kenzo001bae.github.io/baepro-heukdwaeji/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kenzo001bae.github.io/baepro-heukdwaeji/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+  </url>
+  <url>
+    <loc>https://kenzo001bae.github.io/baepro-heukdwaeji/ja.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kenzo001bae.github.io/baepro-heukdwaeji/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kenzo001bae.github.io/baepro-heukdwaeji/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kenzo001bae.github.io/baepro-heukdwaeji/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kenzo001bae.github.io/baepro-heukdwaeji/"/>
+  </url>
+  <url>
+    <loc>https://kenzo001bae.github.io/baepro-heukdwaeji/llms.txt</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
