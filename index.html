@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배프로 흑돼지 | 제주 서귀포 흑돼지 전문점</title>
+<meta name="description" content="제주 서귀포 신시가지, 제주 100% 흑돼지를 1℃ 수족관에서 14일간 워터에이징. 직접 구워 드리는 제주 흑돼지 전문점 배프로 흑돼지.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="배프로 흑돼지 | BAEPRO — Jeju Black Pork">
+<meta property="og:description" content="제주 100% 흑돼지, 1℃ 수족관 14일 워터에이징. 서귀포 신시가지 배프로 흑돼지.">
+<meta property="og:image" content="images/hero-interior.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b0a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23e9a13b' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0908;
+  --ink-2:#100d0b;
+  --panel:#16120f;
+  --panel-2:#1d1815;
+  --wood:#2a1f18;
+  --amber:#e9a13b;
+  --amber-soft:#f4c485;
+  --cream:#f8f1e7;
+  --muted:#b9a897;
+  --muted-2:#8f8175;
+  --line:rgba(248,241,231,.13);
+  --line-strong:rgba(248,241,231,.22);
+  --serif:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Noto Sans KR","Noto Sans CJK KR",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --max:1180px;
+  --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--cream);
+  font-family:var(--sans);font-weight:300;line-height:1.7;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-family:var(--serif);font-weight:500;line-height:1.18;letter-spacing:.01em}
+p{margin:0}
+::selection{background:var(--amber);color:#1a1208}
+
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{
+  font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--amber);margin-bottom:18px;
+}
+.eyebrow small{display:block;letter-spacing:.28em;color:var(--muted-2);font-size:10px;margin-top:8px}
+
+/* ---------- header ---------- */
+.top{
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  display:flex;align-items:center;gap:16px;justify-content:space-between;
+  padding:14px var(--pad);
+  background:linear-gradient(180deg,rgba(11,9,8,.92),rgba(11,9,8,.55) 70%,rgba(11,9,8,0));
+  transition:background .35s ease,box-shadow .35s ease,padding .35s ease;
+}
+.top.solid{background:rgba(11,9,8,.96);box-shadow:0 1px 0 var(--line);padding-top:11px;padding-bottom:11px}
+.brand{display:flex;align-items:baseline;gap:10px;min-width:0}
+.brand b{font-family:var(--serif);font-size:19px;font-weight:500;letter-spacing:.04em;white-space:nowrap}
+.brand b.short{display:none}
+.brand span{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);white-space:nowrap}
+@media (max-width:520px){.brand span{display:none}}
+@media (max-width:620px){
+  .brand b:not(.short){display:none}
+  .brand b.short{display:inline;font-size:17px}
+}
+@media (max-width:430px){
+  .brand b.short{font-size:16px}
+  .langs button{padding:6px 6.5px;font-size:10.5px}
+  .top{gap:8px;padding-left:14px;padding-right:14px}
+}
+
+.langs{display:flex;gap:2px;background:rgba(248,241,231,.06);border:1px solid var(--line);border-radius:999px;padding:3px}
+.langs button{
+  appearance:none;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.02em;
+  padding:7px 11px;border-radius:999px;cursor:pointer;transition:all .22s ease;white-space:nowrap;
+}
+.langs button:hover{color:var(--cream)}
+.langs button[aria-pressed="true"]{background:var(--amber);color:#20160a}
+@media (max-width:420px){.langs button{padding:7px 8px;font-size:11.5px}}
+
+.top .book{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);
+  padding:9px 16px;border-radius:999px;font-size:12.5px;letter-spacing:.06em;transition:all .22s ease;
+  white-space:nowrap;flex:none;
+}
+.top .book svg{width:14px;height:14px;flex:none}
+.top .book:hover{border-color:var(--amber);color:var(--amber-soft)}
+@media (max-width:860px){.top .book{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.03);animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1.1)}}
+.hero-img::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(11,9,8,.72) 0%,rgba(11,9,8,.25) 32%,rgba(11,9,8,.72) 74%,var(--ink) 100%),
+    radial-gradient(120% 80% at 15% 90%,rgba(233,161,59,.14), transparent 60%);
+}
+.hero-inner{position:relative;width:100%;padding-bottom:clamp(40px,7vw,84px);padding-top:120px}
+.hero h1{
+  font-size:clamp(46px,10.5vw,104px);line-height:1.02;letter-spacing:-.01em;
+  margin:0 0 6px;text-shadow:0 2px 40px rgba(0,0,0,.5);
+}
+.hero h1 .latin{
+  display:block;font-family:var(--sans);font-size:clamp(10px,1.5vw,13px);font-weight:500;
+  letter-spacing:.42em;text-transform:uppercase;color:var(--amber);margin-bottom:18px;
+}
+.hero .lead{
+  margin-top:20px;max-width:min(620px,92%);font-size:clamp(14.5px,2vw,17px);
+  color:rgba(248,241,231,.86);font-weight:300;line-height:1.75;
+}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.04em;
+  color:rgba(248,241,231,.9);border:1px solid var(--line-strong);border-radius:999px;
+  padding:7px 13px;background:rgba(11,9,8,.35);backdrop-filter:blur(6px);
+}
+.chip i{width:5px;height:5px;border-radius:50%;background:var(--amber);display:inline-block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-size:13.5px;font-weight:500;letter-spacing:.06em;padding:14px 26px;border-radius:2px;
+  transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--amber);color:#1d1305}
+.btn-primary:hover{background:var(--amber-soft)}
+.btn-ghost{border-color:rgba(248,241,231,.34);color:var(--cream);background:rgba(11,9,8,.25)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber-soft)}
+.btn svg{width:15px;height:15px;flex:none}
+
+/* ---------- facts strip ---------- */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink-2)}
+.facts-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.fact{padding:26px 0;display:flex;gap:14px;align-items:flex-start}
+.fact + .fact{border-left:1px solid var(--line);padding-left:clamp(16px,3vw,32px)}
+.fact svg{width:19px;height:19px;color:var(--amber);flex:none;margin-top:3px}
+.fact b{display:block;font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);margin-bottom:5px}
+.fact span{font-size:13.5px;color:var(--cream);line-height:1.5}
+@media (max-width:760px){
+  .facts-grid{grid-template-columns:1fr}
+  .fact{padding:18px 0}
+  .fact + .fact{border-left:0;border-top:1px solid var(--line);padding-left:0}
+}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.sec{padding:clamp(64px,10vw,124px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(34px,5vw,56px)}
+.sec-head h2{font-size:clamp(30px,5.4vw,50px);letter-spacing:-.01em}
+.sec-head p{margin-top:16px;color:var(--muted);font-size:14.5px;max-width:560px}
+.hr{height:1px;background:var(--line);margin:0}
+
+/* about */
+.about{display:grid;grid-template-columns:0.85fr 1.15fr;gap:clamp(28px,6vw,80px);align-items:start}
+.about-side{position:relative}
+.quote{
+  margin-top:26px;padding-left:20px;border-left:2px solid var(--amber);
+  font-family:var(--serif);font-size:clamp(16px,2.1vw,20px);line-height:1.65;color:var(--cream);
+}
+.quote cite{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--ink-2);padding:clamp(20px,2.6vw,30px);transition:background .3s ease}
+.card:hover{background:var(--panel)}
+.card .no{font-family:var(--serif);font-size:12px;letter-spacing:.2em;color:var(--amber);margin-bottom:14px}
+.card h3{font-size:clamp(17px,2vw,20px);margin-bottom:9px}
+.card p{font-size:13.2px;color:var(--muted);line-height:1.68}
+@media (max-width:900px){
+  .about{grid-template-columns:1fr}
+  .about-side{position:static}
+}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,1.6vw,18px);height:clamp(380px,44vw,620px)}
+.gal figure{margin:0;position:relative;overflow:hidden;background:var(--panel);height:100%;min-height:0}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.gal figure:hover img{transform:scale(1.04)}
+.gal .g1{grid-row:span 2}
+.gal figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;
+  font-size:11.5px;letter-spacing:.1em;color:rgba(248,241,231,.9);
+  background:linear-gradient(transparent,rgba(11,9,8,.85));
+}
+@media (max-width:760px){
+  .gal{grid-template-columns:1fr;grid-template-rows:auto;height:auto}
+  .gal .g1{grid-row:auto;aspect-ratio:16/11}
+  .gal .g2,.gal .g3{aspect-ratio:16/10}
+}
+
+/* food showcase */
+.food-sec{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.foodgal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(170px,19vw,238px);gap:clamp(10px,1.4vw,16px)}
+.foodgal figure{margin:0;position:relative;overflow:hidden;background:var(--panel)}
+.foodgal figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.foodgal figure:hover img{transform:scale(1.045)}
+.foodgal .fg1{grid-column:span 2;grid-row:span 2}
+.foodgal figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:40px 16px 13px;
+  font-size:11.5px;letter-spacing:.08em;color:#fff;
+  text-shadow:0 1px 2px rgba(0,0,0,.5);
+  background:linear-gradient(transparent,rgba(11,9,8,.35) 35%,rgba(11,9,8,.88));
+}
+@media (max-width:760px){
+  .foodgal{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .foodgal figure{aspect-ratio:1/1}
+  .foodgal .fg1{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
+  .foodgal .fg6{grid-column:span 2;aspect-ratio:16/10}
+}
+@media (max-width:480px){
+  .foodgal{grid-template-columns:1fr}
+  .foodgal figure,.foodgal .fg1,.foodgal .fg6{grid-column:auto;aspect-ratio:4/3}
+  .foodgal .fg1{aspect-ratio:16/10}
+}
+
+/* menu */
+.menu-sec{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-note{font-size:12px;color:var(--muted-2);margin-top:10px}
+.mgroup{margin-top:clamp(34px,5vw,52px)}
+.mgroup-head{display:flex;align-items:baseline;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line-strong)}
+.mgroup-head h3{font-size:clamp(20px,3vw,27px)}
+.mgroup-head span{font-size:11px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase}
+.mlist{list-style:none;margin:0;padding:0}
+.mitem{display:grid;grid-template-columns:1fr auto;gap:6px 22px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.mitem:last-child{border-bottom:0}
+.mitem h4{font-family:var(--sans);font-size:15.5px;font-weight:500;letter-spacing:.01em;line-height:1.45;color:var(--cream)}
+.mitem .orig{display:block;font-size:11.5px;color:var(--muted-2);letter-spacing:.02em;margin-top:3px;font-weight:400}
+.mitem .desc{grid-column:1/2;font-size:12.8px;color:var(--muted);line-height:1.65;max-width:640px}
+.mitem .price{
+  font-family:var(--serif);font-size:clamp(16px,2.2vw,19px);color:var(--amber-soft);
+  white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:.02em;
+}
+.mitem .price small{font-family:var(--sans);letter-spacing:.06em}
+.mitem .price .unit-i{font-size:11px;color:var(--muted);margin-left:2px}
+.mitem .price .unit-b{display:inline;font-size:9.5px;letter-spacing:.14em;color:var(--muted-2);margin-left:4px;vertical-align:2px}
+@media (max-width:560px){
+  .mitem{grid-template-columns:1fr auto;gap:4px 14px}
+  .mitem .desc{grid-column:1/-1}
+}
+.menu-board{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,48px);align-items:center;margin-top:clamp(48px,7vw,80px);padding-top:clamp(32px,5vw,48px);border-top:1px solid var(--line)}
+.menu-board img{width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line)}
+.menu-board h3{font-size:clamp(20px,2.8vw,26px);margin-bottom:12px}
+.menu-board p{font-size:13.2px;color:var(--muted)}
+@media (max-width:760px){.menu-board{grid-template-columns:1fr}}
+
+/* menu tags & weights */
+.mtags{display:inline-flex;gap:6px;margin-right:10px;vertical-align:2px;flex-wrap:wrap}
+.mtag{
+  font-family:var(--sans);font-size:9.5px;font-weight:500;letter-spacing:.14em;
+  color:var(--amber);border:1px solid rgba(233,161,59,.45);border-radius:999px;
+  padding:3px 8px;white-space:nowrap;
+}
+.mbadge{
+  font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.16em;
+  background:var(--amber);color:#1d1305;border-radius:999px;padding:3px 8px;white-space:nowrap;
+}
+.mmeta{font-family:var(--sans);font-size:11px;color:var(--muted-2);margin-top:5px;letter-spacing:.02em;line-height:1.5}
+
+/* store info */
+.info-sec{background:var(--ink)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.info-card{background:var(--ink-2);padding:clamp(22px,3vw,34px)}
+.info-card h3,.origin h3{
+  font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--amber);margin-bottom:16px;
+}
+.info-card p{font-size:13.2px;color:var(--muted);line-height:1.75}
+.wifi{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.wifi code{
+  font-family:var(--sans);font-size:clamp(16px,2.4vw,20px);letter-spacing:.07em;color:var(--cream);
+  background:rgba(248,241,231,.06);border:1px solid var(--line-strong);border-radius:4px;padding:9px 14px;
+}
+.wifi .copy{
+  appearance:none;border:1px solid var(--line-strong);background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:11.5px;letter-spacing:.08em;padding:9px 15px;border-radius:999px;cursor:pointer;
+  transition:all .2s ease;
+}
+.wifi .copy:hover{border-color:var(--amber);color:var(--amber-soft)}
+.origin{margin-top:clamp(14px,2vw,18px);border:1px solid var(--line);background:var(--ink-2);padding:clamp(22px,3vw,34px)}
+.origin-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,48px)}
+.origin-list li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed rgba(248,241,231,.09);font-size:13px}
+.origin-list li span:first-child{color:var(--muted)}
+.origin-list li span:last-child{color:var(--cream);white-space:nowrap}
+.origin-note{margin-top:14px;font-size:11px;color:var(--muted-2)}
+@media (max-width:760px){
+  .info-grid{grid-template-columns:1fr}
+  .origin-list{grid-template-columns:1fr}
+}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,72px);align-items:start}
+.info-block + .info-block{margin-top:30px;padding-top:30px;border-top:1px solid var(--line)}
+.info-block h3{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-bottom:14px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;font-size:14px;color:var(--cream);border-bottom:1px dashed rgba(248,241,231,.08)}
+.hours li:last-child{border-bottom:0}
+.hours li span:first-child{color:var(--muted)}
+.hours li.closed span:last-child{color:var(--amber-soft)}
+.addr{font-size:15px;line-height:1.7;color:var(--cream)}
+.addr .rom{display:block;margin-top:6px;font-size:12.5px;color:var(--muted-2);letter-spacing:.02em}
+.tel{display:inline-flex;align-items:center;gap:9px;margin-top:14px;font-family:var(--serif);font-size:clamp(20px,3vw,26px);color:var(--cream);letter-spacing:.02em}
+.tel:hover{color:var(--amber)}
+.tel svg{width:16px;height:16px;color:var(--amber)}
+.plain{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.plain li{position:relative;padding-left:16px;font-size:13.2px;color:var(--muted);line-height:1.6}
+.plain li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;border:1px solid var(--amber);border-radius:50%}
+.visit-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.map-card{position:relative;border:1px solid var(--line);overflow:hidden;background:var(--panel)}
+.map-card img{width:100%;aspect-ratio:3/2;object-fit:cover;opacity:.92}
+.map-card .cap{padding:22px 22px 24px;border-top:1px solid var(--line)}
+.map-card .cap b{display:block;font-family:var(--serif);font-size:18px;margin-bottom:6px}
+.map-card .cap p{font-size:12.5px;color:var(--muted)}
+.map-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.mini{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--line-strong);border-radius:999px;padding:8px 14px;color:var(--cream);
+  transition:all .2s ease;
+}
+.mini:hover{border-color:var(--amber);color:var(--amber-soft)}
+.mini svg{width:13px;height:13px}
+@media (max-width:860px){.visit{grid-template-columns:1fr}}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:var(--ink);padding:clamp(40px,6vw,64px) 0 clamp(96px,12vw,64px)}
+.foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-end}
+.foot .name{font-family:var(--serif);font-size:22px;letter-spacing:.04em}
+.foot .meta{font-size:12px;color:var(--muted-2);line-height:1.9}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.foot-links a:hover{color:var(--amber)}
+.copy{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:11px;color:#6d6259;line-height:1.8}
+
+/* mobile sticky cta */
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:1px;
+  background:rgba(11,9,8,.96);border-top:1px solid var(--line-strong);
+  backdrop-filter:blur(10px);padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+}
+.dock a{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 10px;font-size:13px;font-weight:500;letter-spacing:.05em;border-radius:2px;
+}
+.dock a svg{width:15px;height:15px}
+.dock .call{border:1px solid var(--line-strong);color:var(--cream)}
+.dock .reserve{background:var(--amber);color:#1d1305}
+@media (max-width:760px){
+  .dock{display:flex}
+  .hero{min-height:94svh}
+  .hero-inner{padding-bottom:124px}
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero-img img{animation:none}
+  html{scroll-behavior:auto}
+}
+.lang-fade{animation:langFade .38s ease}
+@keyframes langFade{from{opacity:.35}to{opacity:1}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#top">
+    <b data-i18n="brand">배프로 흑돼지</b>
+    <b class="short" data-i18n="brandShort">배프로</b>
+    <span>Jeju Black Pork</span>
+  </a>
+  <nav class="langs" id="langs" aria-label="Language">
+    <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+  </nav>
+  <a class="book" id="topBook" href="https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+    <span data-i18n="nav.book">예약하기</span>
+  </a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-img">
+    <img src="images/hero-interior.jpg" alt="배프로 흑돼지 매장 내부" id="heroImg">
+  </div>
+  <div class="hero-inner wrap">
+    <h1>
+      <span class="latin" data-i18n="hero.latin">Jeju Seogwipo · Black Pork BBQ</span>
+      <span data-i18n="hero.title">배프로 흑돼지</span>
+    </h1>
+    <p class="lead" data-i18n="hero.lead">제주 100% 흑돼지를 1℃ 수족관에서 14일간 워터에이징. 불판 온도를 살피며 직접 구워 드리는 서귀포 신시가지의 흑돼지 전문점입니다.</p>
+    <div class="chips">
+      <span class="chip"><i></i><span data-i18n="hero.chip1">월–토 16:00–24:00</span></span>
+      <span class="chip"><i></i><span data-i18n="hero.chip2">매주 일요일 휴무</span></span>
+      <span class="chip"><i></i><span data-i18n="hero.chip3">서귀포 혁신도시 신시가지</span></span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+        <span data-i18n="hero.cta1">네이버 예약</span>
+      </a>
+      <a class="btn btn-ghost" href="https://map.naver.com/p/entry/place/2061486829" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span data-i18n="hero.cta2">지도 보기</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap facts-grid">
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      <div><b data-i18n="facts.h1">영업시간</b><span data-i18n="facts.v1">월–토 16:00–24:00 · 라스트오더 23:30</span></div>
+    </div>
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3z"/></svg>
+      <div><b data-i18n="facts.h2">전화</b><span><a href="tel:050713233392">0507-1323-3392</a></span></div>
+    </div>
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <div><b data-i18n="facts.h3">주소</b><span data-i18n="facts.v3">제주 서귀포시 신동로47번길 11, 1층</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== about ===== -->
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="about-side reveal">
+      <p class="eyebrow" data-i18n="about.eyebrow">Why BAEPRO<small data-i18n="about.eyebrow2">제주 흑돼지, 제대로 굽는 집</small></p>
+      <h2 data-i18n="about.title">왜 배프로 흑돼지인가</h2>
+      <blockquote class="quote">
+        <span data-i18n="about.quote">“20여 년간 육가공회사와 프랜차이즈 본사를 운영하며 쌓은 경험으로 만들었습니다. 사돈을 모시고 와도 자신 있습니다.”</span>
+        <cite data-i18n="about.cite">배프로 흑돼지 · 주인장</cite>
+      </blockquote>
+    </div>
+    <div class="cards reveal">
+      <article class="card">
+        <div class="no">01</div>
+        <h3 data-i18n="about.c1t">100% 제주 흑돼지</h3>
+        <p data-i18n="about.c1d">특별히 선별한 제주 흑돼지 삼겹과 목살만 사용합니다. 원육 선별부터 매장에서 직접 관리합니다.</p>
+      </article>
+      <article class="card">
+        <div class="no">02</div>
+        <h3 data-i18n="about.c2t">1℃ 수족관 14일 숙성</h3>
+        <p data-i18n="about.c2d">고기를 넣고 뺄 때 온도 변화가 없는 수족관에서 14일간 워터에이징. 땅속 김치독과 같은 원리로 육즙 손실을 막습니다.</p>
+      </article>
+      <article class="card">
+        <div class="no">03</div>
+        <h3 data-i18n="about.c3t">직접 구워 드립니다</h3>
+        <p data-i18n="about.c3d">불판 온도를 확인하며 직원이 알맞은 시점에 고기를 올리고 구워 드립니다. 편하게 드시기만 하세요.</p>
+      </article>
+      <article class="card">
+        <div class="no">04</div>
+        <h3 data-i18n="about.c4t">황게 양념게장이 기본</h3>
+        <p data-i18n="about.c4d">껍질이 얇은 제주산 황게 양념게장이 기본 상차림으로 나옵니다. 고기 기다리는 동안 먼저 즐겨 보세요.</p>
+      </article>
+      <article class="card">
+        <div class="no">05</div>
+        <h3 data-i18n="about.c5t">무쇠철판 김치와 채소</h3>
+        <p data-i18n="about.c5d">국산 배추와 고춧가루로 담근 김치, 고사리·꽈리고추·양파·콩나물·버섯을 무쇠철판에 함께 구워 드립니다.</p>
+      </article>
+      <article class="card">
+        <div class="no">06</div>
+        <h3 data-i18n="about.c6t">오돌갈비와 된장소스</h3>
+        <p data-i18n="about.c6d">20년간 직접 만들어 온 삼겹 오돌갈비, 그리고 전국 유명 맛집에 납품하는 된장소스로 끓인 황게 된장찌개.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== food ===== -->
+<section class="sec food-sec" id="food">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="food.eyebrow">The Table<small data-i18n="food.eyebrow2">불판 위의 제주 흑돼지</small></p>
+      <h2 data-i18n="food.title">불판 위의 흑돼지</h2>
+      <p data-i18n="food.lead">제주 흑돼지 한판에 황게 양념게장과 젓갈 세 가지, 무쇠철판 채소가 함께 나옵니다. 사진은 모두 매장에서 직접 찍었습니다.</p>
+    </div>
+    <div class="foodgal reveal">
+      <figure class="fg1"><img src="images/food-grill.jpg" alt="불판에 올린 제주 흑돼지 삼겹" loading="lazy"><figcaption data-i18n="food.c1">불판에 올린 제주 흑돼지 삼겹</figcaption></figure>
+      <figure class="fg2"><img src="images/food-raw.jpg" alt="생 흑돼지 한판" loading="lazy"><figcaption data-i18n="food.c2">1℃ 수족관에서 14일, 생 흑돼지 한판</figcaption></figure>
+      <figure class="fg3"><img src="images/food-crab.jpg" alt="황게 양념게장" loading="lazy"><figcaption data-i18n="food.c3">황게 양념게장 · 기본 상차림</figcaption></figure>
+      <figure class="fg4"><img src="images/food-jeotgal.jpg" alt="젓갈 3종 플레터" loading="lazy"><figcaption data-i18n="food.c4">젓갈 3종 · 명란·씨앗·어리굴젓</figcaption></figure>
+      <figure class="fg5"><img src="images/food-ironplate.jpg" alt="무쇠철판 김치와 채소" loading="lazy"><figcaption data-i18n="food.c5">무쇠철판 김치 · 고사리 · 꽈리고추</figcaption></figure>
+      <figure class="fg6"><img src="images/food-table.jpg" alt="배프로 흑돼지 한상 차림" loading="lazy"><figcaption data-i18n="food.c6">오돌갈비와 파채, 한상 차림</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== gallery ===== -->
+<section class="sec" id="space">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="space.eyebrow">The Space</p>
+      <h2 data-i18n="space.title">매장과 숙성고</h2>
+    </div>
+    <div class="gal reveal">
+      <figure class="g1"><img src="images/interior-hall.jpg" alt="매장 홀 내부" loading="lazy"><figcaption data-i18n="space.c1">칠판 메뉴가 있는 홀 · 단체석 8~16명</figcaption></figure>
+      <figure class="g2"><img src="images/water-aging.jpg" alt="1℃ 수족관 숙성고" loading="lazy"><figcaption data-i18n="space.c2">1℃ 수족관 숙성고에서 14일</figcaption></figure>
+      <figure class="g3"><img src="images/exterior-night.jpg" alt="배프로 흑돼지 외관" loading="lazy"><figcaption data-i18n="space.c3">서귀포 신시가지, 저녁의 외관</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== menu ===== -->
+<section class="sec menu-sec" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="menu.eyebrow">Menu</p>
+      <h2 data-i18n="menu.title">메뉴</h2>
+      <p class="menu-note" data-i18n="menu.note">가격은 매장 칠판 메뉴판 기준입니다. 메뉴와 가격은 매장 사정에 따라 달라질 수 있습니다.</p>
+      <p class="menu-note" data-i18n="menu.tagNote">[도민추천] 표시는 서귀포 주민에게 특히 인기 있는 부위입니다.</p>
+    </div>
+    <div id="menuRoot"></div>
+
+    <div class="menu-board reveal">
+      <img src="images/menu-board.jpg" alt="매장 칠판 메뉴판" loading="lazy">
+      <div>
+        <h3 data-i18n="menu.boardT">매장 칠판 메뉴판</h3>
+        <p data-i18n="menu.boardD">매장에 들어서면 분필로 적힌 큰 칠판 메뉴가 반깁니다. 사진을 눌러 크게 보실 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== store info ===== -->
+<section class="sec info-sec" id="info">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="info.eyebrow">Store Info</p>
+      <h2 data-i18n="info.title">매장 안내</h2>
+      <p data-i18n="info.lead">와이파이와 리뷰 이벤트, 원산지 표시를 안내합니다.</p>
+    </div>
+    <div class="info-grid reveal">
+      <div class="info-card">
+        <h3 data-i18n="info.wifiT">손님용 Wi-Fi</h3>
+        <div class="wifi">
+          <code id="wifiPw">cc32gg4364</code>
+          <button type="button" class="copy" id="copyWifi" data-i18n="info.copy">복사</button>
+        </div>
+        <p data-i18n="info.wifiD">무료로 사용하실 수 있습니다. 비밀번호를 복사해 쓰세요.</p>
+      </div>
+      <div class="info-card">
+        <h3 data-i18n="info.eventT">네이버 영수증 리뷰 이벤트</h3>
+        <p data-i18n="info.eventD">영수증 리뷰를 남겨 주시면 젓갈(명란·씨앗·어리굴젓) 중 1가지를 서비스로 드립니다.</p>
+      </div>
+    </div>
+    <div class="origin reveal">
+      <h3 data-i18n="info.originT">원산지 표시</h3>
+      <ul class="origin-list" id="originList"></ul>
+      <p class="origin-note" data-i18n="info.originNote">표시된 원산지는 매장 안내에 따라 달라질 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== visit ===== -->
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="visit.eyebrow">Visit</p>
+      <h2 data-i18n="visit.title">영업시간 · 오시는 길</h2>
+    </div>
+    <div class="visit">
+      <div class="reveal">
+        <div class="info-block">
+          <h3 data-i18n="visit.h.hours">영업시간</h3>
+          <ul class="hours">
+            <li><span data-i18n="visit.hours.days">월요일 – 토요일</span><span>16:00 – 24:00</span></li>
+            <li><span data-i18n="visit.hours.lo">라스트오더</span><span>23:30</span></li>
+            <li class="closed"><span data-i18n="visit.hours.closed">휴무</span><span data-i18n="visit.hours.closedV">매주 일요일</span></li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <h3 data-i18n="visit.h.addr">주소 · 연락처</h3>
+          <p class="addr">
+            <span data-i18n="visit.addr">제주특별자치도 서귀포시 신동로47번길 11, 1층</span>
+            <span class="rom" data-i18n="visit.addrRom">1F, 11, Sindong-ro 47beon-gil, Seogwipo-si, Jeju-do</span>
+          </p>
+          <a class="tel" href="tel:050713233392">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3z"/></svg>
+            0507-1323-3392
+          </a>
+          <div class="visit-cta">
+            <a class="mini" href="https://map.naver.com/p/entry/place/2061486829" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span data-i18n="visit.naverMap">네이버 지도</span>
+            </a>
+            <a class="mini" href="https://www.google.com/maps/search/?api=1&amp;query=Baepro%20Heukdwaeji%2011%20Sindong-ro%2047beon-gil%20Seogwipo-si%20Jeju-do" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              Google Maps
+            </a>
+          </div>
+        </div>
+        <div class="info-block">
+          <h3 data-i18n="visit.h.info">편의 · 주차</h3>
+          <ul class="plain">
+            <li data-i18n="visit.i1">무료 주차 — 가게 앞 3대, 앞 도로와 주변 골목 주차 가능</li>
+            <li data-i18n="visit.i2">단체석 8~16명 · 단체 이용 가능</li>
+            <li data-i18n="visit.i3">유아 의자 · 대기 공간 · 무선 인터넷</li>
+            <li data-i18n="visit.i4">남/녀 화장실 구분 · 출입구와 좌석 휠체어 이용 가능</li>
+            <li data-i18n="visit.i5">지역화폐(카드형·모바일형) 결제 가능</li>
+            <li data-i18n="visit.i6">반려동물 동반은 어렵습니다</li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <h3 data-i18n="visit.h.book">예약</h3>
+          <p class="addr" style="font-size:13.5px;color:var(--muted)" data-i18n="visit.bookD">네이버 예약으로 1~16명까지 바로 예약하실 수 있습니다. 매주 일요일은 예약이 열리지 않습니다.</p>
+          <div class="visit-cta">
+            <a class="btn btn-primary" href="https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+              <span data-i18n="visit.bookBtn">네이버 예약하기</span>
+            </a>
+            <a class="btn btn-ghost" href="tel:050713233392">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3z"/></svg>
+              <span data-i18n="visit.callBtn">전화하기</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="map-card reveal">
+        <img src="images/exterior-night.jpg" alt="배프로 흑돼지 입구" loading="lazy">
+        <div class="cap">
+          <b data-i18n="visit.mapT">찾아오시는 길</b>
+          <p data-i18n="visit.mapD">서귀포 혁신도시 신시가지, 구르메스시 안쪽에 있습니다. 가게 앞 주차 3대 가능.</p>
+          <div class="map-links">
+            <a class="mini" href="https://m.place.naver.com/restaurant/2061486829/home" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+              <span data-i18n="visit.place">네이버 플레이스</span>
+            </a>
+            <a class="mini" href="https://map.naver.com/p/entry/place/2061486829" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span data-i18n="visit.mapBtn">길찾기</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="name">배프로 흑돼지</div>
+        <div class="meta">
+          <span data-i18n="foot.addr">제주특별자치도 서귀포시 신동로47번길 11, 1층</span><br>
+          <a href="tel:050713233392">0507-1323-3392</a> · <span data-i18n="foot.hours">월–토 16:00–24:00 (라스트오더 23:30) · 일요일 휴무</span>
+        </div>
+      </div>
+      <div class="foot-links">
+        <a href="https://m.place.naver.com/restaurant/2061486829/home" target="_blank" rel="noopener">Naver Place</a>
+        <a href="https://map.naver.com/p/entry/place/2061486829" target="_blank" rel="noopener">Naver Map</a>
+        <a href="https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064" target="_blank" rel="noopener">Booking</a>
+      </div>
+    </div>
+    <p class="copy" data-i18n="foot.copy">© 배프로 흑돼지. 메뉴와 가격, 영업시간은 매장 사정에 따라 달라질 수 있습니다. 사진은 매장에서 촬영한 실제 사진입니다.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="call" href="tel:050713233392">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3z"/></svg>
+    <span data-i18n="dock.call">전화</span>
+  </a>
+  <a class="reserve" href="https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+    <span data-i18n="dock.book">네이버 예약</span>
+  </a>
+</div>
+
+<script>
+/* ============ menu data ============ */
+const MENU = [
+  /* ---- 고기류 ---- */
+  { group:"meat", price:92000, weight:"800g", per100:11500,
+    ko:{n:"제주 흑돼지 삼겹, 목살 한판 (3~4인)", d:"특별히 선별된 제주 흑돼지를 1℃ 수족관에서 14일간 워터에이징해 드립니다."},
+    en:{n:"Jeju Black Pork Belly & Neck Set (3–4)", d:"Specially selected Jeju black pork, water-aged for 14 days in a 1℃ tank."},
+    zh:{n:"济州黑猪 五花肉·梅花肉拼盘（3~4人）", d:"精选济州黑猪肉，在1℃水槽中熟成14天后为您奉上。"},
+    ja:{n:"済州黒豚 サムギョプサル・モクサル盛り（3〜4人前）", d:"厳選した済州黒豚を1℃の水槽で14日間ウォーターエイジングしてお出しします。"} },
+  { group:"meat", price:59000, weight:"500g", per100:11800,
+    ko:{n:"제주 흑돼지 삼겹, 목살 한판 (2~3인)", d:"특별히 선별된 제주 흑돼지를 1℃ 수족관에서 14일간 워터에이징해 드립니다."},
+    en:{n:"Jeju Black Pork Belly & Neck Set (2–3)", d:"Specially selected Jeju black pork, water-aged for 14 days in a 1℃ tank."},
+    zh:{n:"济州黑猪 五花肉·梅花肉拼盘（2~3人）", d:"精选济州黑猪肉，在1℃水槽中熟成14天后为您奉上。"},
+    ja:{n:"済州黒豚 サムギョプサル・モクサル盛り（2〜3人前）", d:"厳選した済州黒豚を1℃の水槽で14日間ウォーターエイジングしてお出しします。"} },
+  { group:"meat", price:16000, weight:"150g", per100:10666, tag:"local",
+    ko:{n:"제주 갈매기살 통구이", d:"제주산 통갈매기살을 도축된 지 5일 안의 원육만 골라, 1℃ 수족관에서 육즙 손실 없이 보관해 드립니다."},
+    en:{n:"Whole Jeju Pork Skirt Steak", d:"Only primal Jeju skirt steak within five days of slaughter, kept in the 1℃ tank so no juices are lost."},
+    zh:{n:"济州整块猪护心肉", d:"只选用屠宰5天内的济州原肉，在1℃水槽中保存，锁住肉汁。"},
+    ja:{n:"済州豚ハラミの丸焼き", d:"屠畜から5日以内の済州産原肉のみを選び、1℃の水槽で肉汁を逃さず保管します。"} },
+  { group:"meat", price:16000, weight:"150g", per100:10666, tag:"local", badge:"BEST",
+    ko:{n:"국산 꼬들살", d:"돼지 차돌이라고도 불리는 덜미살을 얇게 썰어 구워 드시기 편하게 만든, 식감이 꼬들한 부위입니다."},
+    en:{n:"Pork Jowl “Kkodeul-sal” (Korean pork)", d:"Also called pork chadol — sliced thin for easy grilling, with a pleasantly springy bite."},
+    zh:{n:"韩国产 脆口肉", d:"又称猪雪花，薄切易烤，口感爽脆。"},
+    ja:{n:"韓国産コドゥルサル", d:"豚の雪花とも呼ばれる部位。薄切りで焼きやすく、コリッとした食感です。"} },
+  { group:"meat", price:16000, weight:"180g", per100:8888, tag:"local",
+    ko:{n:"국산 생막창구이", d:"국내산 돼지막창을 연육해 드립니다."},
+    en:{n:"Grilled Pork Large Intestine (Korean pork)", d:"Korean makchang, tenderized and grilled."},
+    zh:{n:"韩国产 生烤猪大肠", d:"韩国产猪大肠，经嫩化处理后烤制。"},
+    ja:{n:"韓国産 生マクチャン焼き", d:"韓国産豚の大腸を柔らかくしてお出しします。"} },
+  { group:"meat", price:16000, weight:"150g", per100:10666, tag:"local", badge:"HIT",
+    ko:{n:"원조 오돌갈비 (양념구이·간장맛)", d:"제주도에 흔하게 팔지 않는 부위로, 삼겹연골을 수차례 가공 과정을 거쳐 만든 간장양념구이입니다."},
+    en:{n:"Original Odolgalbi (soy-marinated)", d:"Pork belly cartilage, processed over many stages and marinated in soy sauce — a cut rarely sold on Jeju."},
+    zh:{n:"元祖软骨排骨（酱油味）", d:"五花肉软骨经多道工序制成，济州少见的部位。"},
+    ja:{n:"元祖オドルカルビ（醤油味）", d:"サムギョプサルの軟骨を幾度も加工して作る、済州では珍しい部位です。"} },
+  { group:"meat", price:30000, tag:"limited",
+    ko:{n:"캡틴큐 생막걸리", d:"하루 3병만 준비하는 한정 판매 생막걸리입니다."},
+    en:{n:"Captain Q Fresh Makgeolli", d:"Rice wine (makgeolli) — only three bottles are prepared each day."},
+    zh:{n:"Captain Q 生马格利酒", d:"每日仅备3瓶的限量生马格利酒。"},
+    ja:{n:"キャプテンQ 生マッコリ", d:"1日3本だけ用意する限定の生マッコリです。"} },
+
+  /* ---- 추가메뉴 ---- */
+  { group:"extra", price:30000, weight:"250g", per100:12000,
+    ko:{n:"흑돼지 삼겹, 목살 추가", d:"제주 흑돼지를 추가로 주문하실 때 가능한 메뉴입니다. 삼겹·목살을 섞어서, 또는 따로 주문하실 수 있습니다."},
+    en:{n:"Extra Jeju Black Pork Belly / Neck", d:"Add more Jeju black pork — mixed, or belly and neck separately."},
+    zh:{n:"追加 济州黑猪五花肉·梅花肉", d:"可混合点选，也可单独点五花肉或梅花肉。"},
+    ja:{n:"済州黒豚 サムギョプサル・モクサル追加", d:"混ぜても、単品でもご注文いただけます。"} },
+  { group:"extra", price:16000, weight:"250g",
+    ko:{n:"무뼈닭발한판", d:"무뼈닭발을 매운 양념으로 초벌해 드립니다."},
+    en:{n:"Boneless Chicken Feet", d:"Boneless chicken feet, pre-grilled in a spicy marinade."},
+    zh:{n:"无骨鸡爪一盘", d:"无骨鸡爪以辣酱预烤后奉上。"},
+    ja:{n:"骨なし鶏足 一皿", d:"骨なし鶏足を辛味ダレで下焼きしてお出しします。"} },
+  { group:"extra", price:9000, tag:"must",
+    ko:{n:"젓갈플레터 (명란·씨앗·어리굴젓)", d:"명란·씨앗젓갈·어리굴젓 세 가지가 나오는 플레터. 흑돼지와 꼬들살에 잘 어울리는 주인장 강력 추천 사이드입니다."},
+    en:{n:"Salted Seafood Platter (3 kinds)", d:"Pollack roe, sae'at jeotgal and oyster jeotgal — our owner's top pick to go with black pork."},
+    zh:{n:"三款鱼酱拼盘（明太鱼子·籽酱·牡蛎酱）", d:"与黑猪肉绝配，店主强烈推荐的配菜。"},
+    ja:{n:"塩辛3種盛り（明太子・種塩辛・牡蠣の塩辛）", d:"黒豚とコドゥルサルによく合う店主イチオシです。"} },
+  { group:"extra", price:10000,
+    ko:{n:"제주 황게 양념게장", d:"기본으로 제공되는 제주 황게 양념게장이 부족할 때 시키시는 메뉴입니다. 껍질이 얇아 드시기 편한 제주산 황게로 만듭니다."},
+    en:{n:"Jeju Yellow Crab, Spicy Marinade", d:"Extra of the crab we serve on the house — thin-shelled Jeju yellow crab, easy to eat."},
+    zh:{n:"济州黄蟹 辣酱腌蟹", d:"追加免费提供的黄蟹腌蟹，蟹壳薄、易入口。"},
+    ja:{n:"済州黄ガニのヤンニョムケジャン", d:"基本提供のケジャンの追加。殻が薄く食べやすい済州産を使用しています。"} },
+  { group:"extra", price:8000,
+    ko:{n:"제주 황게 된장찌개", d:"껍질이 부드러운 제주산 황게로 끓인 된장찌개. 주인장이 소스 납품도 겸하고 있어 전국 유명 맛집에 납품하는 된장찌개입니다."},
+    en:{n:"Jeju Yellow Crab Soybean Paste Stew", d:"Simmered with thin-shelled Jeju yellow crab and the soybean paste sauce our owner supplies to well-known restaurants nationwide."},
+    zh:{n:"济州黄蟹大酱汤", d:"以壳薄的济州黄蟹，配店主供应给全国知名餐厅的大酱酱料熬制。"},
+    ja:{n:"済州黄ガニのテンジャンチゲ", d:"殻の柔らかい済州産黄ガニと、店主が全国の有名店に卸す味噌ダレで仕上げます。"} },
+  { group:"extra", price:6000,
+    ko:{n:"제주 황게 라면", d:"껍질이 부드러워 드시기 편한 제주산 황게로 만든 라면입니다."},
+    en:{n:"Jeju Yellow Crab Ramen", d:"Ramen made with thin-shelled Jeju yellow crab."},
+    zh:{n:"济州黄蟹拉面", d:"以壳软的济州黄蟹烹制。"},
+    ja:{n:"済州黄ガニのラーメン", d:"殻の柔らかい済州産黄ガニを使ったラーメンです。"} },
+  { group:"extra", price:7000,
+    ko:{n:"물·비빔냉면", d:"칡냉면 면으로 만들어 사골육수로 제공됩니다."},
+    en:{n:"Cold Noodles — Mul / Bibim", d:"Arrowroot noodles, served in beef bone broth (mul) or with spicy sauce (bibim)."},
+    zh:{n:"水冷面·拌冷面", d:"葛冷面面条，配牛骨高汤。"},
+    ja:{n:"水冷麺・ビビン冷麺", d:"葛（チク）冷麺の麺を牛骨スープでご提供します。"} },
+  { group:"extra", price:1000,
+    ko:{n:"공기밥", d:"주문할 때마다 밥솥에서 갓 퍼서 나오는 고봉 공기밥입니다."},
+    en:{n:"Bowl of Rice", d:"A generous bowl, scooped fresh from the rice cooker to order."},
+    zh:{n:"米饭（一碗）", d:"每份现点现盛，分量十足。"},
+    ja:{n:"ご飯（一杯）", d:"注文ごとに炊飯器からよそる、量たっぷりのご飯です。"} },
+  { group:"extra", price:6000,
+    ko:{n:"추가 철판세트 (고사리·꽈리고추·콩나물·국산김치)", d:"기본 제공되는 철판 세트를 드신 뒤 추가로 시키는 메뉴입니다. 무쇠철판에 고사리·꽈리고추·콩나물·국산 김치가 제공됩니다."},
+    en:{n:"Extra Iron Plate Set", d:"A refill of the cast-iron plate set — fern, shishito pepper, bean sprouts and Korean kimchi."},
+    zh:{n:"追加铁板套餐（蕨菜·青椒·豆芽·韩国泡菜）", d:"铸铁板上放蕨菜、青椒、豆芽与韩国泡菜。"},
+    ja:{n:"追加鉄板セット（ゼンマイ・シシトウ・もやし・国産キムチ）", d:"鋳鉄の鉄板にゼンマイ・シシトウ・もやし・国産キムチを添えます。"} },
+  { group:"extra", price:5000,
+    ko:{n:"소주·맥주", d:"병 기준입니다."},
+    en:{n:"Soju / Beer", d:"Bottle."},
+    zh:{n:"烧酒·啤酒", d:"按瓶计。"},
+    ja:{n:"焼酎・ビール", d:"瓶でのご提供です。"} },
+  { group:"extra", price:4000,
+    ko:{n:"제주 막걸리", d:"제주 막걸리 한 병입니다."},
+    en:{n:"Jeju Makgeolli", d:"A bottle of Jeju rice wine."},
+    zh:{n:"济州马格利酒", d:"一瓶济州马格利酒。"},
+    ja:{n:"済州マッコリ", d:"済州マッコリ一瓶です。"} },
+  { group:"extra", price:2000,
+    ko:{n:"음료 (콜라·사이다·환타)", d:"콜라, 사이다, 환타 중 선택하실 수 있습니다."},
+    en:{n:"Soft Drinks (cola, cider, Fanta)", d:"Choose cola, cider (Sprite-type) or Fanta."},
+    zh:{n:"饮料（可乐·雪碧·芬达）", d:"可选可乐、雪碧或芬达。"},
+    ja:{n:"ドリンク（コーラ・サイダー・ファンタ）", d:"コーラ、サイダー、ファンタからお選びいただけます。"} }
+];
+
+/* ============ text ============ */
+const T = {
+  ko:{
+    title:"배프로 흑돼지 | 제주 서귀포 흑돼지 전문점",
+    desc:"제주 서귀포 신시가지, 제주 100% 흑돼지를 1℃ 수족관에서 14일간 워터에이징. 직접 구워 드리는 제주 흑돼지 전문점 배프로 흑돼지.",
+    brand:"배프로 흑돼지",
+    brandShort:"배프로",
+    "nav.book":"예약하기",
+    "hero.latin":"Jeju Seogwipo · Black Pork BBQ",
+    "hero.title":"배프로 흑돼지",
+    "hero.lead":"제주 100% 흑돼지를 1℃ 수족관에서 14일간 워터에이징. 불판 온도를 살피며 직접 구워 드리는 서귀포 신시가지의 흑돼지 전문점입니다.",
+    "hero.chip1":"월–토 16:00–24:00","hero.chip2":"매주 일요일 휴무","hero.chip3":"서귀포 혁신도시 신시가지",
+    "hero.cta1":"네이버 예약","hero.cta2":"지도 보기",
+    "facts.h1":"영업시간","facts.v1":"월–토 16:00–24:00 · 라스트오더 23:30",
+    "facts.h2":"전화","facts.h3":"주소","facts.v3":"제주 서귀포시 신동로47번길 11, 1층",
+    "about.eyebrow":"Why BAEPRO","about.eyebrow2":"제주 흑돼지, 제대로 굽는 집",
+    "about.title":"왜 배프로 흑돼지인가",
+    "about.quote":"“20여 년간 육가공회사와 프랜차이즈 본사를 운영하며 쌓은 경험으로 만들었습니다. 사돈을 모시고 와도 자신 있습니다.”",
+    "about.cite":"배프로 흑돼지 · 주인장",
+    "about.c1t":"100% 제주 흑돼지","about.c1d":"특별히 선별한 제주 흑돼지 삼겹과 목살만 사용합니다. 원육 선별부터 매장에서 직접 관리합니다.",
+    "about.c2t":"1℃ 수족관 14일 숙성","about.c2d":"고기를 넣고 뺄 때 온도 변화가 없는 수족관에서 14일간 워터에이징. 땅속 김치독과 같은 원리로 육즙 손실을 막습니다.",
+    "about.c3t":"직접 구워 드립니다","about.c3d":"불판 온도를 확인하며 직원이 알맞은 시점에 고기를 올리고 구워 드립니다. 편하게 드시기만 하세요.",
+    "about.c4t":"황게 양념게장이 기본","about.c4d":"껍질이 얇은 제주산 황게 양념게장이 기본 상차림으로 나옵니다. 고기 기다리는 동안 먼저 즐겨 보세요.",
+    "about.c5t":"무쇠철판 김치와 채소","about.c5d":"국산 배추와 고춧가루로 담근 김치, 고사리·꽈리고추·양파·콩나물·버섯을 무쇠철판에 함께 구워 드립니다.",
+    "about.c6t":"오돌갈비와 된장소스","about.c6d":"20년간 직접 만들어 온 삼겹 오돌갈비, 그리고 전국 유명 맛집에 납품하는 된장소스로 끓인 황게 된장찌개.",
+    "space.eyebrow":"The Space","space.title":"매장과 숙성고",
+    "space.c1":"칠판 메뉴가 있는 홀 · 단체석 8~16명","space.c2":"1℃ 수족관 숙성고에서 14일","space.c3":"서귀포 신시가지, 저녁의 외관",
+    "food.eyebrow":"The Table","food.eyebrow2":"불판 위의 제주 흑돼지",
+    "food.title":"불판 위의 흑돼지",
+    "food.lead":"제주 흑돼지 한판에 황게 양념게장과 젓갈 세 가지, 무쇠철판 채소가 함께 나옵니다. 사진은 모두 매장에서 직접 찍었습니다.",
+    "food.c1":"불판에 올린 제주 흑돼지 삼겹",
+    "food.c2":"1℃ 수족관에서 14일, 생 흑돼지 한판",
+    "food.c3":"황게 양념게장 · 기본 상차림",
+    "food.c4":"젓갈 3종 · 명란·씨앗·어리굴젓",
+    "food.c5":"무쇠철판 김치 · 고사리 · 꽈리고추",
+    "food.c6":"오돌갈비와 파채, 한상 차림",
+    "menu.eyebrow":"Menu","menu.title":"메뉴",
+    "menu.note":"가격은 2026년 11월 23일 기준입니다. 메뉴와 가격은 매장 사정에 따라 달라질 수 있습니다.",
+    "menu.g1":"고기류","menu.g2":"추가메뉴",
+    "menu.g1n":"6","menu.g2n":"9",
+    "menu.boardT":"매장 칠판 메뉴판","menu.boardD":"매장에 들어서면 분필로 적힌 큰 칠판 메뉴가 반깁니다.",
+    "visit.eyebrow":"Visit","visit.title":"영업시간 · 오시는 길",
+    "visit.h.hours":"영업시간","visit.hours.days":"월요일 – 토요일","visit.hours.lo":"라스트오더","visit.hours.closed":"휴무","visit.hours.closedV":"매주 일요일",
+    "visit.h.addr":"주소 · 연락처","visit.addr":"제주특별자치도 서귀포시 신동로47번길 11, 1층","visit.addrRom":"1F, 11, Sindong-ro 47beon-gil, Seogwipo-si, Jeju-do",
+    "visit.naverMap":"네이버 지도","visit.h.info":"편의 · 주차",
+    "visit.i1":"무료 주차 — 가게 앞 3대, 앞 도로와 주변 골목 주차 가능",
+    "visit.i2":"단체석 8~16명 · 단체 이용 가능",
+    "visit.i3":"유아 의자 · 대기 공간 · 무선 인터넷",
+    "visit.i4":"남/녀 화장실 구분 · 출입구와 좌석 휠체어 이용 가능",
+    "visit.i5":"지역화폐(카드형·모바일형) 결제 가능",
+    "visit.i6":"반려동물 동반은 어렵습니다",
+    "visit.h.book":"예약","visit.bookD":"네이버 예약으로 1~16명까지 바로 예약하실 수 있습니다. 매주 일요일은 예약이 열리지 않습니다.",
+    "visit.bookBtn":"네이버 예약하기","visit.callBtn":"전화하기",
+    "visit.mapT":"찾아오시는 길","visit.mapD":"서귀포 혁신도시 신시가지, 구르메스시 안쪽에 있습니다. 가게 앞 주차 3대 가능.",
+    "visit.place":"네이버 플레이스","visit.mapBtn":"길찾기",
+    "foot.addr":"제주특별자치도 서귀포시 신동로47번길 11, 1층","foot.hours":"월–토 16:00–24:00 (라스트오더 23:30) · 일요일 휴무",
+    "foot.copy":"© 배프로 흑돼지. 메뉴와 가격, 영업시간은 매장 사정에 따라 달라질 수 있습니다. 사진은 매장에서 촬영한 실제 사진입니다.",
+    "dock.call":"전화","dock.book":"네이버 예약",
+    priceUnit:"원", priceFmt:p=>p.toLocaleString('ko-KR')
+  },
+  en:{
+    title:"BAEPRO Heukdwaeji | Jeju Black Pork BBQ, Seogwipo",
+    desc:"Jeju black pork water-aged for 14 days at 1℃, grilled for you at the table. BAEPRO, a black pork restaurant in Seogwipo, Jeju.",
+    brand:"BAEPRO Heukdwaeji",
+    brandShort:"BAEPRO",
+    "nav.book":"Reserve",
+    "hero.latin":"Jeju Seogwipo · Black Pork BBQ",
+    "hero.title":"BAEPRO",
+    "hero.lead":"100% Jeju black pork, water-aged for 14 days in a 1℃ tank — and grilled for you at the table in Seogwipo's new town.",
+    "hero.chip1":"Mon–Sat 16:00–24:00","hero.chip2":"Closed every Sunday","hero.chip3":"Seogwipo Innovation City",
+    "hero.cta1":"Book on Naver","hero.cta2":"View on map",
+    "facts.h1":"Hours","facts.v1":"Mon–Sat 16:00–24:00 · last order 23:30",
+    "facts.h2":"Phone","facts.h3":"Address","facts.v3":"11 Sindong-ro 47beon-gil, Seogwipo-si, Jeju, 1F",
+    "about.eyebrow":"Why BAEPRO","about.eyebrow2":"Jeju black pork, grilled right",
+    "about.title":"Why BAEPRO",
+    "about.quote":"“Twenty years running a meat-processing company and franchise headquarters went into this place. Bring your in-laws — we're sure of it.”",
+    "about.cite":"Owner, BAEPRO Heukdwaeji",
+    "about.c1t":"100% Jeju black pork","about.c1d":"Only specially selected Jeju black pork belly and neck. We choose the primal cuts and handle them ourselves.",
+    "about.c2t":"Water-aged 14 days at 1℃","about.c2d":"Meat rests 14 days in a 1℃ water tank, where the temperature never swings as cuts go in and out — the principle of kimchi buried in the ground. No juice is lost.",
+    "about.c3t":"We grill it for you","about.c3d":"Our staff checks the grill temperature and cooks each cut at the right moment. All you do is eat.",
+    "about.c4t":"Crab on the house","about.c4d":"Every table starts with Jeju yellow crab in a spicy soy marinade, thin-shelled and easy to eat.",
+    "about.c5t":"Kimchi on a cast-iron plate","about.c5d":"Kimchi made with Korean cabbage and chili powder, plus fern, shishito pepper, onion, bean sprouts and mushrooms, grilled on cast iron with your pork.",
+    "about.c6t":"Odolgalbi & our own soybean paste","about.c6d":"Soy-marinated pork rib cartilage we have made for 20 years, and a yellow crab soybean paste stew from the sauce we supply to well-known restaurants nationwide.",
+    "space.eyebrow":"The Space","space.title":"The room & the aging tank",
+    "space.c1":"The hall with its chalkboard menu · group seating for 8–16","space.c2":"14 days in the 1℃ water-aging tank","space.c3":"The storefront in Seogwipo's new town, evening",
+    "food.eyebrow":"The Table","food.eyebrow2":"Jeju black pork at the grill",
+    "food.title":"Black pork at the grill",
+    "food.lead":"A plate of Jeju black pork comes with yellow crab in spicy marinade, three salted seafoods and vegetables on a cast-iron plate. Every photo here was taken at the restaurant.",
+    "food.c1":"Jeju black pork belly on the grill",
+    "food.c2":"Raw black pork, aged 14 days in the 1℃ tank",
+    "food.c3":"Yellow crab in spicy marinade · served on the house",
+    "food.c4":"Three salted seafoods · pollack roe, sae'at, oyster",
+    "food.c5":"Kimchi, fern and shishito on cast iron",
+    "food.c6":"Odolgalbi, scallion salad and the full table",
+    "menu.eyebrow":"Menu","menu.title":"Menu",
+    "menu.note":"Prices as of 23 November 2026. Menu and prices may change with the restaurant's circumstances.",
+    "menu.g1":"Meat","menu.g2":"Extras",
+    "menu.g1n":"6","menu.g2n":"9",
+    "menu.boardT":"The chalkboard menu","menu.boardD":"A large menu in chalk greets you as you walk in.",
+    "visit.eyebrow":"Visit","visit.title":"Hours · Getting here",
+    "visit.h.hours":"Opening hours","visit.hours.days":"Monday – Saturday","visit.hours.lo":"Last order","visit.hours.closed":"Closed","visit.hours.closedV":"Every Sunday",
+    "visit.h.addr":"Address & phone","visit.addr":"1F, 11, Sindong-ro 47beon-gil, Seogwipo-si, Jeju-do, Korea","visit.addrRom":"제주특별자치도 서귀포시 신동로47번길 11, 1층",
+    "visit.naverMap":"Naver Map","visit.h.info":"Facilities & parking",
+    "visit.i1":"Free parking — 3 spaces in front, plus the street and nearby alleys",
+    "visit.i2":"Group seating for 8–16 · group bookings welcome",
+    "visit.i3":"Child seats, waiting area, Wi-Fi",
+    "visit.i4":"Separate men's and women's restrooms · wheelchair access at the entrance and seats",
+    "visit.i5":"Local currency card (지역화폐) accepted",
+    "visit.i6":"No pets, unfortunately",
+    "visit.h.book":"Reservations","visit.bookD":"Book instantly on Naver for 1 to 16 guests. Sundays are closed for bookings.",
+    "visit.bookBtn":"Book on Naver","visit.callBtn":"Call",
+    "visit.mapT":"Finding us","visit.mapD":"In Seogwipo's Innovation City new town, just inside the Gourmet Sushi block. Three parking spaces in front.",
+    "visit.place":"Naver Place","visit.mapBtn":"Directions",
+    "foot.addr":"1F, 11, Sindong-ro 47beon-gil, Seogwipo-si, Jeju-do","foot.hours":"Mon–Sat 16:00–24:00 (last order 23:30) · closed Sundays",
+    "foot.copy":"© BAEPRO Heukdwaeji. Menu, prices and hours may change. Photos were taken at the restaurant.",
+    "dock.call":"Call","dock.book":"Reserve",
+    priceUnit:"KRW", priceFmt:p=>String(p).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+  },
+  zh:{
+    title:"배프로 흑돼지 贝普罗黑猪 | 济州西归浦黑猪肉专门店",
+    desc:"济州西归浦新市区，100%济州黑猪肉，1℃水槽熟成14天，由店员为您烤制。贝普罗黑猪。",
+    brand:"배프로 흑돼지",
+    brandShort:"贝普罗",
+    "nav.book":"预约",
+    "hero.latin":"济州 西归浦 · 黑猪肉烧烤",
+    "hero.title":"贝普罗黑猪",
+    "hero.lead":"100%济州黑猪肉，在1℃水槽中熟成14天，并由店员在桌边为您烤制。位于西归浦新市区的黑猪肉专门店。",
+    "hero.chip1":"周一至周六 16:00–24:00","hero.chip2":"每周日休息","hero.chip3":"西归浦革新城市新市区",
+    "hero.cta1":"Naver 预约","hero.cta2":"查看地图",
+    "facts.h1":"营业时间","facts.v1":"周一–周六 16:00–24:00 · 最后点单 23:30",
+    "facts.h2":"电话","facts.h3":"地址","facts.v3":"济州 西归浦市 新东路47号街 11, 1层",
+    "about.eyebrow":"Why BAEPRO","about.eyebrow2":"济州黑猪肉，烤得地道",
+    "about.title":"为什么选择贝普罗黑猪",
+    "about.quote":"“凭20余年经营肉类加工公司与连锁总部的经验开设了这家店。招待亲家也有自信。”",
+    "about.cite":"贝普罗黑猪 · 店主",
+    "about.c1t":"100%济州黑猪肉","about.c1d":"只使用特别挑选的济州黑猪五花肉与梅花肉，从原肉挑选到店内管理都由我们亲自负责。",
+    "about.c2t":"1℃水槽熟成14天","about.c2d":"在取出放入都不会有温度变化的水槽中熟成14天，如同埋在地下的泡菜缸，锁住肉汁。",
+    "about.c3t":"由我们为您烤制","about.c3d":"店员会确认烤盘温度，在合适时机为您烤肉，您只需安心享用。",
+    "about.c4t":"黄蟹辣酱腌蟹免费奉上","about.c4d":"每桌基本赠送壳薄的济州黄蟹辣酱腌蟹，等肉时可先尝一口。",
+    "about.c5t":"铸铁板泡菜与蔬菜","about.c5d":"用韩国白菜与辣椒粉腌制的泡菜，加上蕨菜、青椒、洋葱、豆芽、蘑菇，在铸铁板上一起烤。",
+    "about.c6t":"软骨排骨与自制大酱","about.c6d":"20年来亲手制作的五花肉软骨排骨，以及供应全国知名餐厅的大酱酱料熬制的黄蟹大酱汤。",
+    "space.eyebrow":"The Space","space.title":"店内与熟成室",
+    "space.c1":"有黑板菜单的大厅 · 团体席 8~16人","space.c2":"1℃水槽熟成室，14天","space.c3":"西归浦新市区的夜晚外观",
+    "food.eyebrow":"The Table","food.eyebrow2":"烤盘上的济州黑猪肉",
+    "food.title":"烤盘上的黑猪肉",
+    "food.lead":"一份济州黑猪肉，搭配黄蟹辣酱腌蟹、三款鱼酱与铸铁板蔬菜一同上桌。照片均为店内实拍。",
+    "food.c1":"铸铁板上的济州黑猪五花肉",
+    "food.c2":"1℃水槽熟成14天的生黑猪肉",
+    "food.c3":"黄蟹辣酱腌蟹 · 基本赠送",
+    "food.c4":"三款鱼酱 · 明太鱼子·籽酱·牡蛎酱",
+    "food.c5":"铸铁板泡菜·蕨菜·青椒",
+    "food.c6":"软骨排骨与葱丝拌菜，一桌丰盛",
+    "menu.eyebrow":"Menu","menu.title":"菜单",
+    "menu.note":"价格为2026年11月23日为准，菜单与价格可能因店内情况调整。",
+    "menu.g1":"肉类","menu.g2":"加点",
+    "menu.g1n":"6","menu.g2n":"9",
+    "menu.boardT":"店内黑板菜单","menu.boardD":"进门就能看到用粉笔写着的大黑板菜单。",
+    "visit.eyebrow":"Visit","visit.title":"营业时间 · 交通",
+    "visit.h.hours":"营业时间","visit.hours.days":"周一 – 周六","visit.hours.lo":"最后点单","visit.hours.closed":"休息日","visit.hours.closedV":"每周日",
+    "visit.h.addr":"地址 · 电话","visit.addr":"济州特别自治道 西归浦市 新东路47号街 11, 1层","visit.addrRom":"제주특별자치도 서귀포시 신동로47번길 11 1층",
+    "visit.naverMap":"Naver 地图","visit.h.info":"设施 · 停车",
+    "visit.i1":"免费停车 — 店前3个车位，门前道路与附近小巷也可停车",
+    "visit.i2":"团体席 8~16人 · 可接待团体",
+    "visit.i3":"儿童座椅 · 等候区 · 无线网络",
+    "visit.i4":"男女洗手间分开 · 入口与座位可轮椅通行",
+    "visit.i5":"可使用地区货币卡（카드형·모바일형）",
+    "visit.i6":"不可携带宠物",
+    "visit.h.book":"预约","visit.bookD":"可通过Naver预约1~16人，立即确认。每周日不开放预约。",
+    "visit.bookBtn":"Naver 预约","visit.callBtn":"打电话",
+    "visit.mapT":"如何前来","visit.mapD":"位于西归浦革新城市新市区，Gourmet寿司内侧。店前可停3辆车。",
+    "visit.place":"Naver Place","visit.mapBtn":"导航",
+    "foot.addr":"济州特别自治道 西归浦市 新东路47号街 11, 1层","foot.hours":"周一–周六 16:00–24:00（最后点单 23:30）· 周日休息",
+    "foot.copy":"© 贝普罗黑猪。菜单、价格与营业时间可能变更。照片为店内实拍。",
+    "dock.call":"电话","dock.book":"Naver 预约",
+    priceUnit:"KRW", priceFmt:p=>String(p).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+  },
+  ja:{
+    title:"배프로 흑돼지（ペプロ黒豚）| 済州・西帰浦の黒豚専門店",
+    desc:"済州西帰浦の新市街。済州黒豚を1℃の水槽で14日間熟成し、スタッフが焼き上げる黒豚専門店です。",
+    brand:"배프로 흑돼지",
+    brandShort:"ペプロ",
+    "nav.book":"予約",
+    "hero.latin":"済州 西帰浦 · 黒豚焼肉",
+    "hero.title":"ペプロ黒豚",
+    "hero.lead":"済州黒豚100%を1℃の水槽で14日間熟成。焼き加減を見ながらスタッフが焼き上げる、西帰浦・新市街の黒豚専門店です。",
+    "hero.chip1":"月〜土 16:00–24:00","hero.chip2":"毎週日曜は休み","hero.chip3":"西帰浦 革新都市 新市街",
+    "hero.cta1":"Naverで予約","hero.cta2":"地図を見る",
+    "facts.h1":"営業時間","facts.v1":"月〜土 16:00–24:00 · ラストオーダー 23:30",
+    "facts.h2":"電話","facts.h3":"住所","facts.v3":"済州 西帰浦市 新東路47番キル 11, 1階",
+    "about.eyebrow":"Why BAEPRO","about.eyebrow2":"済州黒豚を、正しく焼く店",
+    "about.title":"ペプロ黒豚が選ばれる理由",
+    "about.quote":"「20余年、食肉加工会社とフランチャイズ本部を運営してきた経験を注ぎ込みました。親戚をお連れしても自信があります。」",
+    "about.cite":"ペプロ黒豚 · 店主",
+    "about.c1t":"済州黒豚100%","about.c1d":"厳選した済州黒豚のサムギョプサルとモクサルだけを使用。原肉の選別から店内管理まで自ら行います。",
+    "about.c2t":"1℃の水槽で14日熟成","about.c2d":"肉の出し入れで温度が変わらない水槽で14日間ウォーターエイジング。土中のキムチ壺と同じ原理で肉汁を逃しません。",
+    "about.c3t":"スタッフが焼き上げます","about.c3d":"鉄板の温度を確かめ、最適なタイミングでスタッフが焼きます。どうぞ楽にお召し上がりください。",
+    "about.c4t":"黄ガニのケジャン付き","about.c4d":"殻の薄い済州産黄ガニのヤンニョムケジャンが基本のお通しとして付きます。お肉を待つ間にどうぞ。",
+    "about.c5t":"鋳鉄板のキムチと野菜","about.c5d":"国産白菜と唐辛子粉のキムチ、ゼンマイ・シシトウ・玉ねぎ・もやし・きのこを鋳鉄板で一緒に焼き上げます。",
+    "about.c6t":"オドルカルビと味噌ダレ","about.c6d":"20年作り続けるサムギョプサルのオドルカルビ、全国の有名店に卸す味噌ダレで仕上げる黄ガニのテンジャンチゲ。",
+    "space.eyebrow":"The Space","space.title":"店内と熟成庫",
+    "space.c1":"黒板メニューのあるホール · 団体席8〜16名","space.c2":"1℃の水槽熟成庫で14日間","space.c3":"西帰浦・新市街、夜の外観",
+    "food.eyebrow":"The Table","food.eyebrow2":"済州黒豚を鉄板で焼く",
+    "food.title":"鉄板で焼く黒豚",
+    "food.lead":"済州黒豚の一皿に、黄ガニのヤンニョムケジャン、塩辛3種、鋳鉄板の野菜が付きます。写真はすべて店内で撮影したものです。",
+    "food.c1":"鉄板にのせた済州黒豚サムギョプサル",
+    "food.c2":"1℃の水槽で14日熟成、生の黒豚",
+    "food.c3":"黄ガニのヤンニョムケジャン · 基本提供",
+    "food.c4":"塩辛3種 · 明太子・種塩辛・牡蠣の塩辛",
+    "food.c5":"鋳鉄板のキムチ・ゼンマイ・シシトウ",
+    "food.c6":"オドルカルビとネギの和え物、食卓一式",
+    "menu.eyebrow":"Menu","menu.title":"メニュー",
+    "menu.note":"価格は2026年11月23日時点です。メニューと価格は店の事情により変わる場合があります。",
+    "menu.g1":"お肉","menu.g2":"追加メニュー",
+    "menu.g1n":"6","menu.g2n":"9",
+    "menu.boardT":"店内の黒板メニュー","menu.boardD":"ご入店するとチョーク書きの大きな黒板メニューがお出迎えします。",
+    "visit.eyebrow":"Visit","visit.title":"営業時間 · アクセス",
+    "visit.h.hours":"営業時間","visit.hours.days":"月曜 – 土曜","visit.hours.lo":"ラストオーダー","visit.hours.closed":"定休日","visit.hours.closedV":"毎週日曜日",
+    "visit.h.addr":"住所・電話","visit.addr":"済州特別自治道 西帰浦市 新東路47番キル 11, 1階","visit.addrRom":"제주특별자치도 서귀포시 신동로47번길 11 1층",
+    "visit.naverMap":"Naverマップ","visit.h.info":"設備・駐車場",
+    "visit.i1":"駐車無料 — 店前に3台、前の道路と周辺の路地にも駐車可",
+    "visit.i2":"団体席8〜16名 · 団体利用可",
+    "visit.i3":"子ども用椅子・待合スペース・Wi-Fi",
+    "visit.i4":"男性/女性トイレ別 · 入口と座席は車いす利用可",
+    "visit.i5":"地域通貨（カード型・モバイル型）決済可",
+    "visit.i6":"ペットの同伴はできません",
+    "visit.h.book":"予約","visit.bookD":"Naver予約で1〜16名まで即時予約できます。毎週日曜は予約を承っていません。",
+    "visit.bookBtn":"Naverで予約","visit.callBtn":"電話する",
+    "visit.mapT":"アクセス","visit.mapD":"西帰浦・革新都市の新市街、Gourmet寿司の内側にあります。店前に3台駐車可。",
+    "visit.place":"Naverプレイス","visit.mapBtn":"経路案内",
+    "foot.addr":"済州特別自治道 西帰浦市 新東路47番キル 11, 1階","foot.hours":"月〜土 16:00–24:00（ラストオーダー 23:30）· 日曜定休",
+    "foot.copy":"© ペプロ黒豚。メニュー・価格・営業時間は変更になる場合があります。写真は店舗で撮影した実際のものです。",
+    "dock.call":"電話","dock.book":"Naver予約",
+    priceUnit:"KRW", priceFmt:p=>String(p).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+  }
+};
+
+/* ---- 추가 문구 (매장 안내 · 메뉴 태그) ---- */
+const EXTRA = {
+  ko:{
+    "menu.note":"가격은 매장 칠판 메뉴판 기준입니다. 메뉴와 가격은 매장 사정에 따라 달라질 수 있습니다.",
+    "menu.tagNote":"[도민추천] 표시는 서귀포 주민에게 특히 인기 있는 부위입니다.",
+    "menu.boardD":"매장에 들어서면 분필로 적힌 큰 칠판 메뉴가 반깁니다.",
+    "tag.local":"도민추천","tag.must":"필수 추천","tag.limited":"한정판매 1일 3병",
+    per100:function(n){ return '100g ' + n.toLocaleString('ko-KR') + '원'; },
+    "info.eyebrow":"Store Info","info.title":"매장 안내",
+    "info.lead":"와이파이와 리뷰 이벤트, 원산지 표시를 안내합니다.",
+    "info.wifiT":"손님용 Wi-Fi","info.wifiD":"무료로 사용하실 수 있습니다. 비밀번호를 복사해 쓰세요.",
+    "info.copy":"복사","info.copied":"복사됨",
+    "info.eventT":"네이버 영수증 리뷰 이벤트",
+    "info.eventD":"영수증 리뷰를 남겨 주시면 젓갈(명란·씨앗·어리굴젓) 중 1가지를 서비스로 드립니다.",
+    "info.originT":"원산지 표시",
+    "info.originNote":"표시된 원산지는 매장 안내에 따라 달라질 수 있습니다."
+  },
+  en:{
+    "menu.note":"Prices follow the chalkboard menu in the restaurant and may change.",
+    "menu.tagNote":"“Local favorite” marks the cuts Seogwipo regulars order most.",
+    "menu.boardD":"A large menu in chalk greets you as you walk in.",
+    "tag.local":"Local favorite","tag.must":"Must try","tag.limited":"Limited · 3 bottles a day",
+    per100:function(n){ return n.toLocaleString('en-US') + ' per 100g'; },
+    "info.eyebrow":"Store Info","info.title":"Good to know",
+    "info.lead":"Wi-Fi, our review offer, and where our ingredients come from.",
+    "info.wifiT":"Guest Wi-Fi","info.wifiD":"Free for guests. Copy the password below.",
+    "info.copy":"Copy","info.copied":"Copied",
+    "info.eventT":"Naver receipt review offer",
+    "info.eventD":"Leave a receipt review and choose one of our three salted seafoods (pollack roe, sae'at, oyster) on the house.",
+    "info.originT":"Origin of ingredients",
+    "info.originNote":"Origins may change with what the kitchen receives."
+  },
+  zh:{
+    "menu.note":"价格以店内黑板菜单为准，菜单与价格可能变更。",
+    "menu.tagNote":"标注“本地推荐”的是西归浦当地居民最常点的部位。",
+    "menu.boardD":"进门就能看到用粉笔写着的大黑板菜单。",
+    "tag.local":"本地推荐","tag.must":"必点","tag.limited":"限量 每日3瓶",
+    per100:function(n){ return '每100g ' + n.toLocaleString('en-US'); },
+    "info.eyebrow":"Store Info","info.title":"店内须知",
+    "info.lead":"Wi-Fi、点评活动与食材原产地说明。",
+    "info.wifiT":"客用 Wi-Fi","info.wifiD":"免费使用，可复制下方密码。",
+    "info.copy":"复制","info.copied":"已复制",
+    "info.eventT":"Naver 收据点评活动",
+    "info.eventD":"留下收据点评，即可免费获赠三款鱼酱（明太鱼子·籽酱·牡蛎酱）中的一款。",
+    "info.originT":"原产地标示",
+    "info.originNote":"标示的原产地可能随进货情况调整。"
+  },
+  ja:{
+    "menu.note":"価格は店内の黒板メニューによります。メニューと価格は変更になる場合があります。",
+    "menu.tagNote":"「地元推薦」は西帰浦の地元のお客様に特に人気の部位です。",
+    "menu.boardD":"ご入店するとチョーク書きの大きな黒板メニューがお出迎えします。",
+    "tag.local":"地元推薦","tag.must":"必食","tag.limited":"限定 1日3本",
+    per100:function(n){ return '100gあたり' + n.toLocaleString('en-US'); },
+    "info.eyebrow":"Store Info","info.title":"店内のご案内",
+    "info.lead":"Wi-Fi、レビュー特典、食材の原産地をご案内します。",
+    "info.wifiT":"ゲスト用 Wi-Fi","info.wifiD":"無料でご利用いただけます。パスワードをコピーしてお使いください。",
+    "info.copy":"コピー","info.copied":"コピー済み",
+    "info.eventT":"Naver レシートレビュー特典",
+    "info.eventD":"レシートレビューを書いていただくと、塩辛（明太子・種塩辛・牡蠣の塩辛）から1品サービスします。",
+    "info.originT":"原産地表示",
+    "info.originNote":"表示の原産地は仕入れにより変わる場合があります。"
+  }
+};
+Object.keys(EXTRA).forEach(function(l){ Object.assign(T[l], EXTRA[l]); });
+
+/* ---- 원산지 표시 ---- */
+const ORIGIN = [
+  { ko:["돼지고기","제주·국내산"], en:["Pork","Jeju & Korea"],     zh:["猪肉","济州·韩国产"],       ja:["豚肉","済州・韓国産"] },
+  { ko:["황게","제주·국내산"],     en:["Yellow crab","Jeju & Korea"], zh:["黄蟹","济州·韩国产"],     ja:["黄ガニ","済州・韓国産"] },
+  { ko:["닭발","스웨덴·브라질"],   en:["Chicken feet","Sweden, Brazil"], zh:["鸡爪","瑞典·巴西"],     ja:["鶏足","スウェーデン・ブラジル"] },
+  { ko:["배추","국내산"],          en:["Cabbage","Korea"],          zh:["白菜","韩国产"],            ja:["白菜","韓国産"] },
+  { ko:["김치(고춧가루)","국내산"], en:["Kimchi (chili powder)","Korea"], zh:["泡菜（辣椒粉）","韩国产"], ja:["キムチ（唐辛子粉）","韓国産"] },
+  { ko:["두부","외국산"],          en:["Tofu","Imported"],          zh:["豆腐","进口"],              ja:["豆腐","外国産"] },
+  { ko:["쌀","국내산"],            en:["Rice","Korea"],             zh:["大米","韩国产"],            ja:["米","韓国産"] }
+];
+
+function renderOrigin(lang){
+  const list = document.getElementById('originList');
+  if(!list) return;
+  list.innerHTML = ORIGIN.map(function(o){
+    const pair = o[lang] || o.ko;
+    return '<li><span>' + pair[0] + '</span><span>' + pair[1] + '</span></li>';
+  }).join('');
+}
+
+/* ---- Wi-Fi 비밀번호 복사 ---- */
+(function(){
+  const btn = document.getElementById('copyWifi');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    const code = document.getElementById('wifiPw');
+    const text = code ? code.textContent.trim() : '';
+    const done = function(){
+      const t = T[current];
+      btn.textContent = t['info.copied'];
+      setTimeout(function(){ btn.textContent = t['info.copy']; }, 1600);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(done);
+    } else {
+      const r = document.createRange(); r.selectNodeContents(code);
+      const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      try{ document.execCommand('copy'); }catch(e){}
+      done();
+    }
+  });
+})();
+
+/* ============ render ============ */
+const ORDER = ['ko','en','zh','ja'];
+let current = 'ko';
+
+function priceHTML(item, t){
+  if(current === 'ko') return t.priceFmt(item.price) + '<small class="unit-i">원</small>';
+  return t.priceFmt(item.price) + '<small class="unit-b">KRW</small>';
+}
+
+function tagsHTML(item, t){
+  const out = [];
+  if(item.tag) out.push('<span class="mtag">' + t['tag.' + item.tag] + '</span>');
+  if(item.badge) out.push('<span class="mbadge">' + item.badge + '</span>');
+  return out.length ? '<span class="mtags">' + out.join('') + '</span>' : '';
+}
+
+function metaHTML(item, t){
+  const bits = [];
+  if(item.weight) bits.push(item.weight);
+  if(item.per100) bits.push(t.per100(item.per100));
+  return bits.length ? '<div class="mmeta">' + bits.join(' · ') + '</div>' : '';
+}
+
+function menuItemHTML(item, t, lang){
+  const loc = item[lang];
+  const orig = lang === 'ko' ? '' : '<span class="orig">' + item.ko.n + '</span>';
+  return '<li class="mitem">' +
+    '<h4>' + tagsHTML(item, t) + loc.n + orig + '</h4>' +
+    '<div class="price">' + priceHTML(item, t) + metaHTML(item, t) + '</div>' +
+    '<p class="desc">' + loc.d + '</p>' +
+    '</li>';
+}
+
+function renderMenu(lang){
+  const t = T[lang];
+  const meat = MENU.filter(m=>m.group==='meat');
+  const extra = MENU.filter(m=>m.group==='extra');
+  document.getElementById('menuRoot').innerHTML =
+    '<div class="mgroup"><div class="mgroup-head"><h3>' + t['menu.g1'] + '</h3><span>' + meat.length + '</span></div><ul class="mlist">' +
+      meat.map(i=>menuItemHTML(i,t,lang)).join('') + '</ul></div>' +
+    '<div class="mgroup"><div class="mgroup-head"><h3>' + t['menu.g2'] + '</h3><span>' + extra.length + '</span></div><ul class="mlist">' +
+      extra.map(i=>menuItemHTML(i,t,lang)).join('') + '</ul></div>';
+}
+
+function applyLang(lang){
+  if(!T[lang]) return;
+  current = lang;
+  const t = T[lang];
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+  document.title = t.title;
+  const md = document.querySelector('meta[name="description"]');
+  if(md) md.setAttribute('content', t.desc);
+
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(t[k] !== undefined) el.textContent = t[k];
+  });
+  document.querySelectorAll('#langs button').forEach(b=>{
+    b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+  });
+  renderMenu(lang);
+  renderOrigin(lang);
+
+  const body = document.body;
+  body.classList.remove('lang-fade');
+  void body.offsetWidth;
+  body.classList.add('lang-fade');
+
+  try{ localStorage.setItem('baepro.lang', lang); }catch(e){}
+}
+
+document.getElementById('langs').addEventListener('click', e=>{
+  const b = e.target.closest('button[data-lang]');
+  if(b) applyLang(b.dataset.lang);
+});
+
+/* header solid on scroll */
+const topEl = document.getElementById('top');
+const onScroll = () => topEl.classList.toggle('solid', window.scrollY > 40);
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* reveal — position based, so a fast flick can't skip a section */
+let pending = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+function revealVisible(){
+  const vh = window.innerHeight;
+  for(let i=pending.length-1;i>=0;i--){
+    const r = pending[i].getBoundingClientRect();
+    if(r.top < vh*0.92){ pending[i].classList.add('in'); pending.splice(i,1); }
+  }
+}
+let ticking = false;
+window.addEventListener('scroll', function(){
+  if(ticking) return;
+  ticking = true;
+  requestAnimationFrame(function(){ revealVisible(); ticking = false; });
+},{passive:true});
+window.addEventListener('resize', revealVisible);
+window.addEventListener('load', revealVisible);
+revealVisible();
+
+/* init language */
+let initial = 'ko';
+try{
+  const saved = localStorage.getItem('baepro.lang');
+  if(saved && T[saved]) initial = saved;
+}catch(e){}
+applyLang(initial);
+</script>
+</body>
+</html>
