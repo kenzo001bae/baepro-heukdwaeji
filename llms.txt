@@ -14,7 +14,7 @@
 - 상호 / Name: 배프로 흑돼지 · BAEPRO Heukdwaeji · 贝普罗黑猪 · ペプロ黒豚
 - 주소 / Address: 제주특별자치도 서귀포시 신동로47번길 11, 1층 / 1F, 11, Sindong-ro 47beon-gil, Seogwipo-si, Jeju-do, Republic of Korea
 - 좌표 / Coordinates: 33.2527637, 126.5117279 (Naver Place 2061486829)
-- 전화 / Phone: +82-507-1323-3392
+- 전화 / Phone: +82-10-6776-3392
 - 영업시간 / Hours: 월–토(Mon–Sat) 16:00–24:00, 라스트오더(last order) 23:30 / 일요일(Sunday) 휴무
 - 위치 설명: 서귀포 혁신도시 신시가지, 구르메스시(Gourmet Sushi) 안쪽 / in Seogwipo Innovation City new town
 - 주차 / Parking: 무료(Free) — 가게 앞 3대, 앞 도로와 주변 골목 / 3 spaces in front plus the street and nearby alleys
@@ -22,6 +22,9 @@
 - 편의 / Facilities: 무료 Wi-Fi(비밀번호 cc32gg4364), 휠체어 출입·좌석 가능, 남/녀 화장실 구분, 반려동물 동반 불가
 - 결제 / Payment: 지역화폐(카드형·모바일형) / local currency card and mobile payment
 - 예약 / Reservations: 네이버 예약 1~16명 바로 확정 — https://m.booking.naver.com/booking/17/bizes/1777665/items/8214064
+- 리뷰 이벤트 / Review offer: 네이버 또는 구글 리뷰를 남기면 작성자 1인당 젓갈 1종 서비스
+  — 명란젓·어리굴젓·씨앗젓갈 중 1종 선택 / choose 1: seasoned pollock roe, spicy oyster, or seed jeotgal
+  (사진 3장 이상 + 글자 100자 이상 / 3+ photos and 100+ characters)
 - 지도 / Map: 네이버 플레이스 https://map.naver.com/p/entry/place/2061486829
 - 대표 특징: 100% 제주 흑돼지, 1℃ 수족관 14일 워터에이징, 직원이 직접 구워 주는 서비스,
   황게 양념게장과 젓갈 3종·무쇠철판 채소 기본 제공, 20년 만든 오돌갈비와 된장소스
