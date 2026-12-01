@@ -1,8 +1,12 @@
 # 배프로 흑돼지 — 4개 국어 웹사이트 (SEO · AI 검색 최적화)
 
 제주 서귀포 `배프로 흑돼지`의 소개·메뉴·예약 안내 원페이지 사이트입니다.
-디자인·문구·메뉴 데이터는 `src/site.template.html` 한 파일에 있고,
+디자인·문구·메뉴 데이터는 작업 공간의 `src/site.template.html` 한 파일에 있고,
 `tools/build_site.py`가 한국어·영어·중국어·일본어 정적 페이지와 검색 파일을 만듭니다.
+
+> 이 GitHub 저장소에는 **배포본만** 올라가 있습니다(`index.html`·`en.html`·`zh.html`·`ja.html`·
+> `llms.txt`·`robots.txt`·`sitemap.xml`·`images/`). 원본 `src/`와 빌드 도구 `tools/`는
+> 작업 공간(`site/baepro-heukdwaeji/`)에 있으며, 고친 뒤 다시 빌드해 이곳으로 복사합니다.
 
 ## 파일 구성
 
